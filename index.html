@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Todo App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Tasks</h1>
+      <p class="subtitle" id="task-count">0 items</p>
+    </header>
+
+    <form id="todo-form" autocomplete="off">
+      <input type="text" id="todo-input" placeholder="What needs to be done?" required>
+      <button type="submit" id="add-btn">Add</button>
+    </form>
+
+    <div class="filters">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="active">Active</button>
+      <button class="filter-btn" data-filter="completed">Completed</button>
+    </div>
+
+    <ul id="todo-list"></ul>
+
+    <footer id="footer" class="hidden">
+      <span id="items-left">0 items left</span>
+      <button id="clear-completed">Clear completed</button>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
